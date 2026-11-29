@@ -12,7 +12,7 @@ Home Assistant-pysslare från Sverige 🇸🇪 Jag bygger mitt smarta hem kring 
 
 #### 🛠️ Det jag pysslar med
 
-Home Assistant · Zigbee (ZHA) · button-card · Bubble Card · Music Assistant · TrueNAS · AdGuard Home
+Home Assistant · Zigbee (ZHA) · button-card · Bubble Card · Music Assistant · TrueNAS · AdGuard Home, Nginx, Immich
 
 ---
 
