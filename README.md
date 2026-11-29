@@ -8,6 +8,7 @@ Home Assistant-pysslare från Sverige 🇸🇪 Jag bygger mitt smarta hem kring 
 |---|---------|-------------|
 | 🕯️ | **[Adventsljusstake](https://github.com/Kenn1b/ha-adventsljusstake)** | Dashboardkort som tänder ett nytt ljus varje advent, låter ljusen brinna sakta ner och räknar ner till julafton |
 | 🔥 | **[Brandskydd](https://github.com/Kenn1b/ha-brandskydd)** | Blueprint som bryter strömmen till valda uttag vid rökalarm, med kvittens för falsklarm och återställning med ett tryck |
+| 🔋 | **[UPS & NAS](https://github.com/Kenn1b/ha-ups-nas)** | Blueprints som stänger ner en NAS säkert vid strömavbrott och startar den automatiskt när strömmen är tillbaka |
 | 🔍 | **[Lovelace-lint](https://github.com/Kenn1b/ha-lovelace-lint)** | Nattlig kontroll som hittar trasiga entiteter, länkar och mallar i dina dashboards innan du märker dem |
 
 #### 🛠️ Det jag pysslar med
