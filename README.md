@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/logo-bgld-banderoll.svg" width="220" alt="BGLD-SYSTEM: ett hus med en server i en stålring">
-</p>
-
 ## Om mig
 
 Jag bygger och driver ett lokalt styrt smart hem i Home Assistant, med fokus på stabil drift, energistyrning och tydliga kontrollpaneler. Här delar jag kort, blueprints och verktyg som har bevisat sitt värde i vardagen.
