@@ -1,27 +1,35 @@
-<p align="center">
-  <img src="assets/logo.svg" width="160" alt="Kenneths logga: ett hus med en server i en stålring">
-</p>
+## Kenneth
 
-### Hej! 👋 Jag heter Kenneth
+Jag bygger och driver ett lokalt styrt smart hem i Home Assistant, med fokus på stabil drift, energistyrning och tydliga kontrollpaneler. Här delar jag kort, blueprints och verktyg som har bevisat sitt värde i vardagen.
 
-Home Assistant-pysslare från Sverige 🇸🇪 Jag bygger mitt smarta hem kring en minimalistisk kontrollpanel och lokala Zigbee-prylar, och delar här det som kan vara till nytta för fler.
+### Projekt
 
-#### 🏠 Mina projekt
+**Energi**
 
-| | Projekt | Beskrivning |
-|---|---------|-------------|
-| 🕯️ | **[Adventsljusstake](https://github.com/Kenn1b/ha-adventsljusstake)** | Dashboardkort som tänder ett nytt ljus varje advent, låter ljusen brinna sakta ner och räknar ner till julafton |
-| 🔥 | **[Brandskydd](https://github.com/Kenn1b/ha-brandskydd)** | Blueprint som bryter strömmen till valda uttag vid rökalarm, med kvittens för falsklarm och återställning med ett tryck |
-| 🔋 | **[UPS & NAS](https://github.com/Kenn1b/ha-ups-nas)** | Blueprints som stänger ner en NAS säkert vid strömavbrott och startar den automatiskt när strömmen är tillbaka |
-| ⚡ | **[Vitvaror & elpris](https://github.com/Kenn1b/ha-vitvaror-elpris)** | Tvätt, tork och disk spärras vid högt elpris men aldrig mitt i ett program – med fördröjd start och notis när maskinen är klar |
-| 💡 | **[Elkollen](https://github.com/Kenn1b/ha-elkollen)** | Lättbegripligt kort som visar dygnets el och kostnad, vart elen tog vägen och vad månaden landar på – direkt från HA:s statistik |
-| 📊 | **[Elhistorik](https://github.com/Kenn1b/ha-elhistorik)** | Kort med elförbrukning och kostnad över tid – per dygn, månad, veckodag och apparat – från en nattlig CSV-logg |
-| 🔍 | **[Lovelace-lint](https://github.com/Kenn1b/ha-lovelace-lint)** | Nattlig kontroll som hittar trasiga entiteter, länkar och mallar i dina dashboards innan du märker dem |
+| Projekt | Beskrivning |
+|---------|-------------|
+| [Elkollen](https://github.com/Kenn1b/ha-elkollen) | Kort som visar dygnets förbrukning och kostnad, vart elen tar vägen och en prognos för månaden, direkt från Home Assistants statistik |
+| [Elhistorik](https://github.com/Kenn1b/ha-elhistorik) | Förbrukning och kostnad över tid per dygn, månad, veckodag och apparat, från en nattlig CSV-logg |
+| [Vitvaror & elpris](https://github.com/Kenn1b/ha-vitvaror-elpris) | Prisstyrning av tvätt, tork och disk som aldrig avbryter ett pågående program, med fördröjd start och klarnotis |
 
-#### 🛠️ Det jag pysslar med
+**Säkerhet och drift**
 
-Home Assistant · Zigbee (ZHA) · button-card · Bubble Card · Music Assistant · TrueNAS · AdGuard Home, Nginx, Immich
+| Projekt | Beskrivning |
+|---------|-------------|
+| [Brandskydd](https://github.com/Kenn1b/ha-brandskydd) | Bryter strömmen till utvalda uttag vid brandlarm, med kvittens för falsklarm och återställning till läget före larmet |
+| [UPS & NAS](https://github.com/Kenn1b/ha-ups-nas) | Säker nedstängning av NAS vid strömavbrott och automatisk start när strömmen är tillbaka |
+| [Lovelace-lint](https://github.com/Kenn1b/ha-lovelace-lint) | Nattlig kontroll som hittar trasiga entiteter, länkar och mallar i dashboards innan de märks |
 
----
+**Dashboard**
 
-💬 Hittat ett fel eller har en idé? Öppna gärna en *issue* i respektive repo.
+| Projekt | Beskrivning |
+|---------|-------------|
+| [Adventsljusstake](https://github.com/Kenn1b/ha-adventsljusstake) | Säsongskort som tänder ett nytt ljus varje advent, låter ljusen brinna ner och räknar ner till julafton |
+
+### Plattform
+
+Home Assistant · Zigbee (ZHA) · TrueNAS · AdGuard Home · Nginx · Immich · button-card · Bubble Card · Music Assistant
+
+### Kontakt
+
+Har du hittat ett fel eller har ett förslag? Öppna en issue i respektive repo.
