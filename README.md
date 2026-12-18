@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.svg" width="160" alt="Kenneths logga: ett hus med en server i en stålring">
+</p>
+
 ### Hej! 👋 Jag heter Kenneth
 
 Home Assistant-pysslare från Sverige 🇸🇪 Jag bygger mitt smarta hem kring en minimalistisk kontrollpanel och lokala Zigbee-prylar, och delar här det som kan vara till nytta för fler.
