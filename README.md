@@ -1,4 +1,4 @@
-## Kenneth
+## Om mig
 
 Jag bygger och driver ett lokalt styrt smart hem i Home Assistant, med fokus på stabil drift, energistyrning och tydliga kontrollpaneler. Här delar jag kort, blueprints och verktyg som har bevisat sitt värde i vardagen.
 
