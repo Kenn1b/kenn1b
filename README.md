@@ -25,6 +25,13 @@ Jag bygger och driver ett lokalt styrt smart hem i Home Assistant, med fokus på
 | Projekt | Beskrivning |
 |---------|-------------|
 | [Adventsljusstake](https://github.com/Kenn1b/ha-adventsljusstake) | Säsongskort som tänder ett nytt ljus varje advent, låter ljusen brinna ner och räknar ner till julafton |
+| [Väderkort med klädråd](https://github.com/Kenn1b/ha-vader-kladrad) | Väderkort som säger vad du ska ha på dig idag, när paraplyet behövs och när bilen är bättre |
+
+**Hemskärm**
+
+| Projekt | Beskrivning |
+|---------|-------------|
+| [Kalender och väder](https://github.com/Kenn1b/ha-kalender-vader-widget) | Android-widget i Claude-appen med dagens datum, vädret och dagens händelser från Home Assistant |
 
 ### Plattform
 
